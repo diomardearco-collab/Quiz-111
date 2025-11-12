@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz - Top Anime (Jikan API)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Top Anime ONA - Jikan API</h1>
+  </header>
+
+  <main>
+    <section class="selector">
+      <label for="animeSelect">Seleccione un anime:</label>
+      <select id="animeSelect">
+        <option value="">-- Seleccione un anime --</option>
+      </select>
+    </section>
+
+    <section class="tabla">
+      <table id="animeTable">
+        <thead>
+          <tr>
+            <th>Título en inglés</th>
+            <th>Título en japonés</th>
+            <th>Imagen</th>
+            <th>Episodios</th>
+            <th>Duración</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
